@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 800 245" role="img" aria-label="Terminal card about Madhuka Fernando">
+  <style>
+    .m{font:13px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+    .pr{fill:#38D0F0;font-weight:700} .cm{fill:#FFFFFF} .ky{fill:#38D0F0} .vl{fill:#E6EDF3}
+    .tt{font:12px 'Segoe UI',Arial,sans-serif;fill:#8A93A8}
+    @keyframes bl{0%,50%{opacity:1}50.01%,100%{opacity:0}}
+    @keyframes l0{0%,5.00%{opacity:0}6.20%,93%{opacity:1}100%{opacity:0}}
+    @keyframes l1{0%,13.12%{opacity:0}14.32%,93%{opacity:1}100%{opacity:0}}
+    @keyframes l2{0%,21.25%{opacity:0}22.45%,93%{opacity:1}100%{opacity:0}}
+    @keyframes l3{0%,29.38%{opacity:0}30.57%,93%{opacity:1}100%{opacity:0}}
+    @keyframes l4{0%,37.50%{opacity:0}38.70%,93%{opacity:1}100%{opacity:0}}
+    @keyframes l5{0%,45.62%{opacity:0}46.83%,93%{opacity:1}100%{opacity:0}}
+    @keyframes l6{0%,53.75%{opacity:0}54.95%,93%{opacity:1}100%{opacity:0}}
+  </style>
+  <rect x="0.5" y="0.5" width="799" height="244" rx="14" fill="#0A0E1B" stroke="#151C2E"/>
+  <path d="M0.5 14.5a14 14 0 0 1 14-14h771a14 14 0 0 1 14 14V38H0.5z" fill="#0D1322"/>
+  <line x1="0" y1="38" x2="800" y2="38" stroke="#151C2E"/>
+  <circle cx="24" cy="19" r="6" fill="#FF5F56"/><circle cx="46" cy="19" r="6" fill="#FFBD2E"/><circle cx="68" cy="19" r="6" fill="#27C93F"/>
+  <text x="400" y="23" text-anchor="middle" class="tt">madnex ~ madhuka</text>
+    <g style="animation:l0 16.0s linear infinite;opacity:0"><text x="28" y="72" class="m"><tspan class="pr">❯</tspan> <tspan class="cm">cat madnex.profile</tspan></text></g>
+  <g style="animation:l1 16.0s linear infinite;opacity:0"><text x="28" y="102" class="m"><tspan class="ky">whoami</tspan><tspan x="130" class="vl">Madhuka Fernando — CS Undergraduate @ NSBM Green University</tspan></text></g>
+  <g style="animation:l2 16.0s linear infinite;opacity:0"><text x="28" y="127" class="m"><tspan class="ky">studio</tspan><tspan x="130" class="vl">Madnex — custom software &amp; full-stack platforms</tspan></text></g>
+  <g style="animation:l3 16.0s linear infinite;opacity:0"><text x="28" y="152" class="m"><tspan class="ky">focus</tspan><tspan x="130" class="vl">Scalable web apps, AI platforms &amp; pixel-perfect interfaces</tspan></text></g>
+  <g style="animation:l4 16.0s linear infinite;opacity:0"><text x="28" y="177" class="m"><tspan class="ky">stack</tspan><tspan x="130" class="vl">TypeScript · Next.js · React · Node.js · Express · C# · SQL Server</tspan></text></g>
+  <g style="animation:l5 16.0s linear infinite;opacity:0"><text x="28" y="202" class="m"><tspan class="ky">location</tspan><tspan x="130" class="vl">Sri Lanka</tspan></text></g>
+  <g style="animation:l6 16.0s linear infinite;opacity:0"><text x="28" y="232" class="m"><tspan class="pr">❯</tspan></text><rect x="46" y="219" width="8" height="16" fill="#38D0F0" style="animation:bl 1s steps(1) infinite"/></g>
+</svg>

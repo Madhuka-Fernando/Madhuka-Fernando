@@ -1,77 +1,90 @@
 <div align="center">
-  <img height="160" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYndkZjY4ZWVmcWVjaDNzZHZmODU3NDE1cXY3NDBzd2l1MW9ic2psbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JqmupuTVZYaQX5s094/giphy.gif"  />
+
+<img src="./assets/hero-banner.svg" alt="Madhuka Fernando - Founder @ Madnex" width="100%" />
+
+<a href="https://www.madnex.online/"><img src="https://img.shields.io/badge/Madnex-madnex.online-050810?style=for-the-badge&amp;logo=vercel&amp;logoColor=38D0F0&amp;labelColor=050810&amp;color=38D0F0" alt="Madnex Portfolio" /></a>
+<a href="https://www.linkedin.com/in/madhuka-fernando/"><img src="https://img.shields.io/badge/LinkedIn-Connect-050810?style=for-the-badge&amp;logo=linkedin&amp;logoColor=38D0F0&amp;labelColor=050810&amp;color=38D0F0" alt="LinkedIn" /></a>
+<a href="mailto:info.madhukafdo@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-050810?style=for-the-badge&amp;logo=gmail&amp;logoColor=38D0F0&amp;labelColor=050810&amp;color=38D0F0" alt="Email" /></a>
+<br>
+<img src="https://komarev.com/ghpvc/?username=Madhuka-Fernando&amp;label=PROFILE+VIEWS&amp;color=38D0F0&amp;style=for-the-badge&amp;labelColor=050810" alt="Profile views" />
+
+<img src="./assets/divider.svg" width="100%" height="16" alt="" />
+
+<img src="./assets/terminal-about.svg" alt="Terminal - about me" width="100%" />
+
+<img src="./assets/divider.svg" width="100%" height="16" alt="" />
+
 </div>
 
-###
+## 🧰 Tech Arsenal
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌐 Languages</h4>
+      <img src="https://skillicons.dev/icons?i=ts,js,cs,py&amp;theme=dark" alt="Languages" /><br/>
+      <sub>TypeScript · JavaScript · C# · Python</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚛️ Frontend</h4>
+      <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,html,css&amp;theme=dark" alt="Frontend" /><br/>
+      <sub>Next.js · React · Tailwind CSS · HTML5 · CSS3</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⚙️ Backend &amp; Data</h4>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,supabase&amp;theme=dark" alt="Backend" />
+      <img src="https://img.shields.io/badge/SQL_Server-0A0E1B?style=flat-square&amp;logo=microsoftsqlserver&amp;logoColor=38D0F0" alt="SQL Server" height="48" /><br/>
+      <sub>Node.js · Express · Supabase · SQL Server</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🛠️ Tools &amp; Deploy</h4>
+      <img src="https://skillicons.dev/icons?i=git,github,vercel&amp;theme=dark" alt="Tools" /><br/>
+      <sub>Git · GitHub · Vercel</sub>
+    </td>
+  </tr>
+</table>
+
+<div align="center"><img src="./assets/divider.svg" width="100%" height="16" alt="" /></div>
+
+## 🚀 Featured Projects
+
+<!-- EDIT PROJECTS HERE : start -->
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Madnex Studio</h3>
+      <p>Custom software & full-stack digital agency platform.</p>
+      <img src="https://img.shields.io/badge/Next.js-0A0E1B?style=flat-square&logo=nextdotjs&logoColor=38D0F0" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-0A0E1B?style=flat-square&logo=typescript&logoColor=38D0F0" alt="TypeScript" /> <img src="https://img.shields.io/badge/Tailwind-0A0E1B?style=flat-square&logo=tailwindcss&logoColor=38D0F0" alt="Tailwind" /> <img src="https://img.shields.io/badge/Supabase-0A0E1B?style=flat-square&logo=supabase&logoColor=38D0F0" alt="Supabase" /><br/><br/>
+      <a href="https://www.madnex.online/">🌍 Live Website</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎯 focus-vault</h3>
+      <p>Modern productivity & focus management web application.</p>
+      <img src="https://img.shields.io/badge/TypeScript-0A0E1B?style=flat-square&logo=typescript&logoColor=38D0F0" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-0A0E1B?style=flat-square&logo=react&logoColor=38D0F0" alt="React" /><br/><br/>
+      <a href="https://github.com/Madhuka-Fernando/focus-vault">🔗 Repository</a>
+      <a href="https://https://focus-vault-ten.vercel.app//">🌍 Live Website</a>
+    </td>
+  </tr>
+</table>
+<!-- EDIT PROJECTS HERE : end -->
+
+<div align="center"><img src="./assets/divider.svg" width="100%" height="16" alt="" /></div>
+
+## 📊 GitHub Analytics
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/madhuka-fernando/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://api.whatsapp.com/send/?phone=94742425418&text&type=phone_number&app_absent=0" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="whatsapp logo"  />
-  </a>
-  <a href="https://www.instagram.com/mf_dev_studio/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Madhuka-Fernando&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0A0E1B&amp;title_color=38D0F0&amp;icon_color=38D0F0&amp;text_color=E6EDF3&amp;ring_color=38D0F0" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Madhuka-Fernando&amp;layout=compact&amp;hide_border=true&amp;bg_color=0A0E1B&amp;title_color=38D0F0&amp;text_color=E6EDF3" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=Madhuka-Fernando&amp;hide_border=true&amp;background=0A0E1B&amp;ring=38D0F0&amp;fire=38D0F0&amp;currStreakLabel=38D0F0&amp;sideLabels=E6EDF3&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=8A93A8" alt="GitHub streak" />
+
+<img src="./assets/divider.svg" width="100%" height="16" alt="" />
+
+## 🐍 Contribution Snake
+
+<img src="https://raw.githubusercontent.com/Madhuka-Fernando/Madhuka-Fernando/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%" />
+
 </div>
-
-###
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Madhuka-Fernando.Madhuka-Fernando&"  />
-</div>
-
-###
-
-<h1 align="center">Hi 👋  I'm Madhuka Fernando</h1>
-
-###
-
-<div align="center">
-  <img height="200" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NXg0N2JlZm4wZTM2N3IycGRrazlwZDNlaXZjbW51N215aHAwcDZzZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/yyVph7ANKftIs/giphy.gif"  />
-</div>
-
-###
-
-<h3 align="center">👩‍💻  About Me</h3>
-
-###
-
-<p align="center">I'm Madhuka, from Chilaw.<br><br>- 🔭 I’m working as a student, trying out small coding projects.<br>- 📚 I'm currently learning Computer Science and exploring new programming concepts.<br>- ⚡ In my free time I enjoy traveling.</p>
-
-###
-
-<h3 align="left">🛠 Language and tools</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" height="40" alt="wordpress logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-</div>
-
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Madhuka-Fernando&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
-
-###
