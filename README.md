@@ -50,7 +50,6 @@
 
 ## 🚀 Featured Projects
 
-<!-- EDIT PROJECTS HERE : start -->
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
@@ -68,7 +67,6 @@
     </td>
   </tr>
 </table>
-<!-- EDIT PROJECTS HERE : end -->
 
 <div align="center"><img src="./assets/divider.svg" width="100%" height="16" alt="" /></div>
 
@@ -79,7 +77,7 @@
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=Madhuka-Fernando&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0A0E1B&amp;title_color=38D0F0&amp;icon_color=38D0F0&amp;text_color=E6EDF3&amp;ring_color=38D0F0" alt="GitHub stats" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Madhuka-Fernando&amp;layout=compact&amp;hide_border=true&amp;bg_color=0A0E1B&amp;title_color=38D0F0&amp;text_color=E6EDF3" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=Madhuka-Fernando&amp;hide_border=true&amp;background=0A0E1B&amp;ring=38D0F0&amp;fire=38D0F0&amp;currStreakLabel=38D0F0&amp;sideLabels=E6EDF3&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=8A93A8" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=Madhuka-Fernando&amp;hide_border=true&amp;background=0A0E1B&amp;ring=38D0F0&amp;fire=38D0F0&amp;currStreakLabel=38D0F0&amp;sideLabels=E6EDF3&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=8A93A8&amp;timezone=Asia/Colombo" alt="GitHub streak" />
 
 <img src="./assets/divider.svg" width="100%" height="16" alt="" />
 
